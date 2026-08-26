@@ -1,6 +1,9 @@
 # Ignore node_modules directory
 node_modules/
 
+# Ignore local npm auth config (may contain tokens)
+.npmrc
+
 # Ignore compiled output
 dist/
 /.env
