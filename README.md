@@ -35,4 +35,6 @@ Vero: accessibility widget for websites. easy to install, just copy and paste th
 We welcome contributions from anyone who is interested in improving this. If you would like to contribute, please fork the repository and submit a pull request. ❤️
 
 ## 🎓 License
-Vero is released under the MIT License
+Vero is released under the MIT License.
+
+Forked from [Sienna Accessibility Widget](https://github.com/bennyluk/Sienna-Accessibility-Widget) by Benny Luk.
