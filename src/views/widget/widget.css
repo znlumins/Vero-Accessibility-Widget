@@ -1,19 +1,22 @@
-.asw-widget,
-.asw-menu {
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.vero-widget,
+.vero-menu {
     -webkit-user-select: none;
     -moz-user-select: none;
     -ms-user-select: none;
     user-select: none;
     font-weight: 400;
+    font-family: 'Poppins', sans-serif;
     -webkit-font-smoothing: antialiased;
 }
 
-.asw-widget *,
-.asw-menu * {
+.vero-widget *,
+.vero-menu * {
     box-sizing: border-box !important;
 }
 
-.asw-menu-btn {
+.vero-menu-btn {
     position: fixed;
     z-index: 500000;
     left: 30px;
@@ -26,7 +29,9 @@
     width: 58px;
     height: 58px;
     display: flex;
-    cursor: pointer;
+    cursor: grab;
+    touch-action: none;
+    -webkit-user-drag: none;
     border: 3px solid white !important;
     outline: 5px solid #0048ff!important;
     text-decoration: none !important;
@@ -34,7 +39,12 @@
     background: linear-gradient(96deg, rgba(50,108,255,1) 0%, rgba(0,72,255,1) 100%) !important;
 }
 
-.asw-menu-btn svg {
+.vero-menu-btn.vero-dragging {
+    cursor: grabbing;
+    transition: none;
+}
+
+.vero-menu-btn svg {
     width: 36px;
     height: 36px;
     min-height: 36px;
@@ -44,17 +54,17 @@
     background: transparent !important;
 }
 
-.asw-menu-btn:hover {
+.vero-menu-btn:hover {
     transform: scale(1.05);
 }
 
 @media only screen and (max-width: 768px) {
-    .asw-menu-btn {
+    .vero-menu-btn {
         width: 42px;
         height: 42px;
     }
 
-    .asw-menu-btn svg {
+    .vero-menu-btn svg {
         width: 26px;
         height: 26px;
         min-height: 26px;

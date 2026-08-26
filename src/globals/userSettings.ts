@@ -1,12 +1,16 @@
 import { getStorageData, saveStorageData } from "@/storage";
 
-export const userSettings = {
+export const userSettings: {
+  lang: string | undefined;
+  position: { left: number; top: number } | undefined;
+  states: Record<string, unknown>;
+} = {
   lang: undefined,
   position: undefined,
   states: {}
 };
 
-export const STORAGE_KEY = "asw-user-settings";
+export const STORAGE_KEY = "vero-user-settings";
 
 export function setUserStateSettings(state) {
     userSettings.states = {

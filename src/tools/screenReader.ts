@@ -69,7 +69,7 @@ export default function screenReader() {
   return;
   /*
   if (enable) {
-    window.__asw__onClickScreenReader = (event) => {
+    window.__vero__onClickScreenReader = (event) => {
       var clickedElement = event.target;
 
       if (!["BODY", "HEAD", "HTML"].includes(clickedElement.nodeName)) {
@@ -79,11 +79,11 @@ export default function screenReader() {
       }
     }
 
-    document.addEventListener('click', window.__asw__onClickScreenReader);
+    document.addEventListener('click', window.__vero__onClickScreenReader);
   } else {
-    if (window.__asw__onClickScreenReader) {
-      document.removeEventListener('click', window.__asw__onClickScreenReader);
-      delete window.__asw__onClickScreenReader;
+    if (window.__vero__onClickScreenReader) {
+      document.removeEventListener('click', window.__vero__onClickScreenReader);
+      delete window.__vero__onClickScreenReader;
     }
   }
     */

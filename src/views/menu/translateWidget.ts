@@ -12,7 +12,7 @@ function getTranslatedLabel(el: Element, defaultValue: string): string {
 }
 
 export default function translateWidget(): void {
-    $widget.querySelectorAll(".asw-card-title, .asw-translate").forEach((el) => {
+    $widget.querySelectorAll(".vero-card-title, .vero-translate").forEach((el) => {
         const text = el.textContent?.trim() || "";
         el.textContent = getTranslatedLabel(el, text);
     });

@@ -1,17 +1,14 @@
-# 👩‍🦽 Sienna: Accessibility Widget for Websites
+# 👩‍🦽 Vero: Accessibility Widget for Websites
 
 ![Banner Image](banner.png)
 
-[![GitHub license](https://img.shields.io/github/license/bennyluk/Sienna-Accessibility-Widget)](https://github.com/bennyluk/Sienna-Accessibility-Widget/blob/master/LICENSE)
-[![GitHub release](https://img.shields.io/github/v/release/bennyluk/Sienna-Accessibility-Widget)](https://github.com/bennyluk/Sienna-Accessibility-Widget/releases)
-[![GitHub issues](https://img.shields.io/github/issues/bennyluk/Sienna-Accessibility-Widget)](https://github.com/bennyluk/Sienna-Accessibility-Widget/issues)
+[![GitHub license](https://img.shields.io/github/license/znlumins/Vero-Accessibility-Widget)](https://github.com/znlumins/Vero-Accessibility-Widget/blob/master/LICENSE)
+[![GitHub release](https://img.shields.io/github/v/release/znlumins/Vero-Accessibility-Widget)](https://github.com/znlumins/Vero-Accessibility-Widget/releases)
+[![GitHub issues](https://img.shields.io/github/issues/znlumins/Vero-Accessibility-Widget)](https://github.com/znlumins/Vero-Accessibility-Widget/issues)
 
-Sienna: accessibility widget for websites. easy to install, just copy and paste the plugin. Fast performance with lightweight plugin (~30kb).
+Vero: accessibility widget for websites. easy to install, just copy and paste the plugin. Fast performance with lightweight plugin (~30kb).
 
 ## 🎉 Getting Started
-[View Demo](https://accessibility-widget.pages.dev)
-
-[Install the plugin quickly with just a copy and paste](https://accessibility-widget.pages.dev/#setup)
 
 ## 🚀 Features
 
@@ -38,4 +35,4 @@ Sienna: accessibility widget for websites. easy to install, just copy and paste 
 We welcome contributions from anyone who is interested in improving this. If you would like to contribute, please fork the repository and submit a pull request. ❤️
 
 ## 🎓 License
-Sienna is released under the MIT License
+Vero is released under the MIT License

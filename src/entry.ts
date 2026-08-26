@@ -1,4 +1,4 @@
-import sienna from "./sienna";
+import vero from "./vero";
 import { getDefaultLanguage } from "./i18n/getDefaultLanguage";
 import { getScriptDataAttribute } from "./utils/getScriptDataAttribute";
 import observeHTMLLang from "./utils/observeHTMLLang";
@@ -16,7 +16,7 @@ async function initialize() {
         };
         
         await loadLanguages();
-        window.SiennaPlugin = sienna({
+        window.VeroPlugin = vero({
             options
         });
 

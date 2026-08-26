@@ -44,10 +44,9 @@ const baseConfig = {
   ],
   banner: {
     js: `/*!
- * Sienna Accessibility Widget v${packageJson.version}
+ * Vero Accessibility Widget v${packageJson.version}
  * (c) ${new Date().getFullYear()} ${packageJson.author}
  * License: ${packageJson.license}
- * Home Page: ${packageJson.homepage}
  * Repository: ${packageJson.repository.url}
  */`
   }
@@ -55,9 +54,9 @@ const baseConfig = {
 
 // Build targets
 const targets = {
-  esm: { format: 'esm', outfile: 'dist/sienna-accessibility.esm.js' },
-  cjs: { format: 'cjs', outfile: 'dist/sienna-accessibility.cjs.js' },
-  umd: { format: 'iife', outfile: 'dist/sienna-accessibility.umd.js', globalName: 'SiennaAccessibility' }
+  esm: { format: 'esm', outfile: 'dist/vero-accessibility.esm.js' },
+  cjs: { format: 'cjs', outfile: 'dist/vero-accessibility.cjs.js' },
+  umd: { format: 'iife', outfile: 'dist/vero-accessibility.umd.js', globalName: 'VeroAccessibility' }
 };
 
 const buildTarget = targets[targetFormat];
